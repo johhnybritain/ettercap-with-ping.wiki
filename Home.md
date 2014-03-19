@@ -38,7 +38,7 @@ Active connection list:
 192.168.1.100:3074  -      78.34.2.XXX:61355 U active  TX: 99316 RX: 0 PING DST No Reply, Germany, North Rhine-Westphalia, Cologne
 192.168.1.100:3074  -    65.55.42.XXX:3074  U active  TX: 15239 RX: 0 PING DST min/avg/max: 155.5/155.9/156.8 ms loss: 0%, United States, Washington, Redmond
 192.168.1.100:3074  -    136.179.4.XXX:3074  U active  TX: 23349 RX: 0 PING DST No Reply, United States, Nevada, Las Vegas
- 82.21.19.XXX:33263 -   192.168.1.XXX:3074  U active  TX: 3422 RX: 3314 PING SRC No Reply, United Kingdom, England, Portsmouth
+82.21.19.XXX:33263 -   192.168.1.XXX:3074  U active  TX: 3422 RX: 3314 PING SRC No Reply, United Kingdom, England, Portsmouth
 192.168.1.100:3074  -      78.34.2.XXX:3074  U active  TX: 7120 RX: 0 PING DST No Reply, Germany, North Rhine-Westphalia, Cologne
 86.16.133.XXX:3074  -   192.168.1.XXX:3074  U active  TX: 1094 RX: 938 PING SRC No Reply, United Kingdom, England, Bristol
 82.34.187.XXX:3074  -   192.168.1.XXX:3074  U active  TX: 938 RX: 1094 PING SRC No Reply, United Kingdom, England, Nailsea
