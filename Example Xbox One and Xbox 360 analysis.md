@@ -39,12 +39,10 @@ LAGGY GAME:
     X.X.X.X:3074  - X.X.X.X:25219 U active  TX: 1664 RX: 1408 PING SRC min/avg/max: 50.9/52.8/54.9 ms loss: 0%, TELEFONICA DE ESPANA, Red de servicios IP, MADRID, SPAIN
     X.X.X.X:3074  - X.X.X.X:25219 U active  TX: 1592 RX: 1336 PING SRC min/avg/max: 41.3/43.2/49.2 ms loss: 0%, Vodafone GmbH, ARCOR AG, KOBLENZ, GERMANY
 
-
 GOOD GAME:
 
     X.X.X.X:25219 - X.X.X.X:3074  U active  TX: 1287669 RX: 964793 PING DST min/avg/max: 9.6/11.5/13.8 ms loss: 0%, Choopa, LLC, GameServers.com, LONDON, UNITED KINGDOM
     X.X.X.X:3074  - X.X.X.X:25219 U active  TX: 4104 RX: 3296 PING SRC No Reply, BT Public Internet Service, BT-CENTRAL-PLUS IP pools, LEICESTER, UNITED KINGDOM
-
 
 LAGGY GAME:
 
@@ -121,10 +119,9 @@ LAGGY GAME:
     X.X.X.X:31577 - X.X.X.X:25219 U active  TX: 72 RX: 0 PING SRC No Reply, NTL, NTL, LEICESTER, UNITED KINGDOM
     X.X.X.X:3074  - X.X.X.X:25219 U active  TX: 171 RX: 0 PING SRC No Reply, Demonware Limited, Demonware Limited, DUBLIN, IRELAND
 
-Active connection list:
+LAGGY GAME:
 
     X.X.X.X:25219 - X.X.X.X:3074  U active  TX: 502584 RX: 388399 PING DST min/avg/max: 10.9/11.7/13.0 ms loss: 0%, Choopa, LLC, GameServers.com, LONDON, UNITED KINGDOM
-
 
 LAGGY GAME:
 
@@ -138,12 +135,10 @@ LAGGY GAME:
     X.X.X.X:3074  - X.X.X.X:25219 U active  TX: 1664 RX: 1408 PING SRC min/avg/max: 50.9/52.8/54.9 ms loss: 0%, TELEFONICA DE ESPANA, Red de servicios IP, MADRID, SPAIN
     X.X.X.X:3074  - X.X.X.X:25219 U active  TX: 1592 RX: 1336 PING SRC min/avg/max: 41.3/43.2/49.2 ms loss: 0%, Vodafone GmbH, ARCOR AG, KOBLENZ, GERMANY
 
-
 GOOD GAME:
 
     X.X.X.X:25219 - X.X.X.X:3074  U active  TX: 1287669 RX: 964793 PING DST min/avg/max: 9.6/11.5/13.8 ms loss: 0%, Choopa, LLC, GameServers.com, LONDON, UNITED KINGDOM
     X.X.X.X:3074  - X.X.X.X:25219 U active  TX: 4104 RX: 3296 PING SRC No Reply, BT Public Internet Service, BT-CENTRAL-PLUS IP pools, LEICESTER, UNITED KINGDOM
-
 
 LAGGY GAME:
 
