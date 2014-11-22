@@ -4,13 +4,15 @@ The below dumps are from recent games on Xbox One and Xbox 360, both games were 
 
 However, the location data is accurate enough to give an indication of how poor the matchmaking is for someone based in Europe. In the Xbox One example during one game I have active connections to UK, France, Spain, Italy and even have connections to Japan, China as well as the usual MS connections in the US.
 
-You can also see from this output that it is difficult to detect dedicated servers for Xbox One, no one connection stands out with the most throughput on port 3074 or 3076. I would have expected the Demonware connection to be host since they are a video game hosting company, but the TX and RX traffic seems to low.
+You can also see from this output that it is difficult to detect dedicated servers for Xbox One, no one connection stands out with the most throughput on port 3074 or 3076. I would have expected the Demonware connection to be host since they are a video game hosting company, but the TX and RX traffic seems too low.
 
-In contrast it is easy to spot the dedicated server for Xbox 360 (Choopa, Gameservers.com). One other interesting thing is the second line on Xbox one dump - every game seems to have a connection with high data throughput to an MS server in US, but its transmitted (TX) data only no received (R) data (are they recording my games?)
+In contrast it is easy to spot the dedicated server for Xbox 360 (Choopa, Gameservers.com). One other interesting thing is the second line on Xbox one dump - every game seems to have a connection with high data throughput to an MS server in US, but its transmitted (TX) data only no received (RX) data (are they recording my games?)
 
 Anyone interested in playing with the tool or measuring their own connection, the tool is available on GITHHUB at the following URL: https:// github.com/johhnybritain/ettercap-with-ping
 
 The tool is based on ettercap, which can intercept network traffic on a LAN, and is enhanced with ping, whois and geoip2. Running the tool will add some latency to your network connection but given the level of lag in the game 1 or 2ms is not going to make much difference.
+
+WARNING: This is only for those that know what they are doing, it could break your network and make your gaming experience worse. 
 
 Xbox One Games:
 
