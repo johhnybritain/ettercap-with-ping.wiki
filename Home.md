@@ -24,6 +24,8 @@ Needs MaxMind GeoLite2-City.mmdb database (http://dev.maxmind.com/geoip/geoip2/g
 
 Example Usage:
 
+[Example Xbox One and Xbox 360 analysis](https://github.com/johhnybritain/ettercap-with-ping/wiki/Exmaple-Xbox-One-and-Xbox-360-analysis)
+
 Using ettercap ARP poisoning to intercept all xbox live traffic.
 
 ettercap -Tq -i eth0 -M arp:remote /192.168.1.100/ /192.168.1.254/ -P autoadd 2>/dev/null
