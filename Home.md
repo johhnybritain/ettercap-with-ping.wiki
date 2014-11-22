@@ -28,7 +28,7 @@ Using ettercap ARP poisoning to intercept all xbox live traffic.
 
 ettercap -Tq -i eth0 -M arp:remote /192.168.1.100/ /192.168.1.254/ -P autoadd 2>/dev/null
 
-Active connection list:
+Active connection list - During Xbox One Call of Duty Advanced Warfare game:
 
      192.168.1.19:3076  - 209.170.124.117:3074  U active  TX: 1838 RX: 24 PING DST min/avg/max: 169.9/171.3/172.9 ms loss: 0%, TeliaSonera International Carrier, Demonware Limited, DUBLIN, IRELAND
      192.168.1.19:3076  -   104.40.155.49:31000 U active  TX: 987539 RX: 0 PING DST No Reply, Microsoft Corporation, Microsoft Corporation, NULL, NULL
