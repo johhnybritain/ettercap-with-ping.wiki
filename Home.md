@@ -28,7 +28,7 @@ Example Usage:
 
 Using ettercap ARP poisoning to intercept all xbox live traffic.
 
-ettercap -Tq -i eth0 -M arp:remote /192.168.1.100/ /192.168.1.254/ -P autoadd 2>/dev/null
+ettercap -Tq -i eth0 -M arp:remote /192.168.1.100/ /192.168.1.2/ -P autoadd
 
 Active connection list - During Xbox One Call of Duty Advanced Warfare game:
 
