@@ -1,10 +1,10 @@
-Ettercap with added ping and geolocation lookup for active connections. Uses free GeoLite2-City database from maxminddb (http://dev.maxmind.com/geoip/geoip2/geolite2/).
+Ettercap with added ping and geolocation lookup for active connections. Uses pwhois for whois and geolocation data, and can use free GeoLite2-City database from maxminddb (http://dev.maxmind.com/geoip/geoip2/geolite2/), for additional location data.
 
-Developed to intercept traffic for online gaming from consoles like xbox 360, and ping peer connected divices to determine network latency that could affect lag in onling games.
+Developed to intercept traffic for online gaming from consoles like xbox one and xbox 360, and ping peer connected divices to determine network latency that could affect lag in onling games.
 
 Added command line options:
 
--g --geoip2 to specify location of GeoLite2-City.mmdb file, default is /usr/local/lib/GeoLite2-City.mmdb
+-g --geoip2 to enable maxminddb and specify location of GeoLite2-City.mmdb file, default is /usr/local/lib/GeoLite2-City.mmdb
 
 -x --ping to specify the number of ping packets to send, default is 5
 
@@ -12,15 +12,15 @@ Added command line options:
 
 Added text UI commands:
 
-(xX) lists active connections, pings any remote hosts, and finds geolocation info using the geolite2 database
+(xX) lists active connections, pings any remote hosts, and finds geolocation info using whois and maxminddb (if maxminddb enabled)
 
-(aA) lists active connections and finds geolocation info using the geolite2 database
+(aA) lists active connections and finds geolocation info using whois and maxminddb database (if maxminddb  enabled)
 
 Dependencies:
 
-Needs MaxMind C API (http://dev.maxmind.com/geoip/geoip2/downloadable/)
+Needs MaxMind C API (http://dev.maxmind.com/geoip/geoip2/downloadable/) - if maxminddb is enabled
 
-Needs MaxMind GeoLite2-City.mmdb database (http://dev.maxmind.com/geoip/geoip2/geolite2/)
+Needs MaxMind GeoLite2-City.mmdb database (http://dev.maxmind.com/geoip/geoip2/geolite2/) - if maxminddb is enabled
 
 Example Usage:
 
@@ -30,28 +30,22 @@ ettercap -Tq -i eth0 -M arp:remote /192.168.1.100/ /192.168.1.254/ -P autoadd 2>
 
 Active connection list:
 
-192.168.1.100:3074  -    82.23.12.XXX:3074  U active  TX: 1420176 RX: 0 PING DST min/avg/max: 37.4/39.6/41.7 ms loss: 0%, United Kingdom, England, Dunstable
-
-192.168.1.100:3074  -   88.108.47.XXX:3074  U active  TX: 3768 RX: 0 PING DST No Reply, United Kingdom
-
-192.168.1.100:3074  - 212.140.202.XXX:3074  U active  TX: 1728 RX: 0 PING DST No Reply, United Kingdom, England, Kings Lynn
-
-192.168.1.100:3074  -  109.13.184.XXX:3074  U active  TX: 105822 RX: 0 PING DST No Reply, France, Auvergne, Joze
-
-192.168.1.100:3074  -  151.226.57.XXX:3074  U active  TX: 3888 RX: 0 PING DST min/avg/max: 28.2/28.3/28.6 ms loss: 0%, United Kingdom, England, Birmingham
-
-192.168.1.100:3074  -     2.30.232.XXX:1024  U active  TX: 3888 RX: 0 PING DST No Reply, United Kingdom, England, Kidderminster
-
-192.168.1.100:3074  -      78.34.2.XXX:61355 U active  TX: 99316 RX: 0 PING DST No Reply, Germany, North Rhine-Westphalia, Cologne
-
-192.168.1.100:3074  -    65.55.42.XXX:3074  U active  TX: 15239 RX: 0 PING DST min/avg/max: 155.5/155.9/156.8 ms loss: 0%, United States, Washington, Redmond
-
-192.168.1.100:3074  -    136.179.4.XXX:3074  U active  TX: 23349 RX: 0 PING DST No Reply, United States, Nevada, Las Vegas
-
-82.21.19.XXX:33263 -   192.168.1.XXX:3074  U active  TX: 3422 RX: 3314 PING SRC No Reply, United Kingdom, England, Portsmouth
-
-192.168.1.100:3074  -      78.34.2.XXX:3074  U active  TX: 7120 RX: 0 PING DST No Reply, Germany, North Rhine-Westphalia, Cologne
-
-86.16.133.XXX:3074  -   192.168.1.XXX:3074  U active  TX: 1094 RX: 938 PING SRC No Reply, United Kingdom, England, Bristol
-
-82.34.187.XXX:3074  -   192.168.1.XXX:3074  U active  TX: 938 RX: 1094 PING SRC No Reply, United Kingdom, England, Nailsea
+     192.168.1.19:3076  - 209.170.124.117:3074  U active  TX: 1838 RX: 24 PING DST min/avg/max: 169.9/171.3/172.9 ms loss: 0%, TeliaSonera International Carrier, Demonware Limited, DUBLIN, IRELAND
+     192.168.1.19:3076  -   104.40.155.49:31000 U active  TX: 987539 RX: 0 PING DST No Reply, Microsoft Corporation, Microsoft Corporation, NULL, NULL
+     192.168.1.19:3076  -    2.216.45.131:3076  U active  TX: 5293 RX: 2384 PING DST min/avg/max: 39.5/45.0/61.3 ms loss: 0%, British Sky Broadcasting Limited, Sky Broadband, LONDON, UNITED KINGDOM
+     192.168.1.19:3076  -    93.209.92.40:3076  U active  TX: 4403 RX: 5686 PING DST No Reply, Deutsche Telekom AG, Deutsche Telekom AG, BERLIN, GERMANY
+     192.168.1.19:3076  -  151.66.151.250:3076  U active  TX: 4419 RX: 0 PING DST No Reply, WIND Telecomunicazioni S.p.A., WIND Telecomunicazioni S.p.A, COLOGNO MONZESE, ITALY
+     192.168.1.19:3076  -    82.22.79.164:3076  U active  TX: 4502 RX: 0 PING DST No Reply, NTL, NTL, NORWICH, UNITED KINGDOM
+     192.168.1.19:3076  -   176.26.193.37:3076  U active  TX: 5439 RX: 2432 PING DST min/avg/max: 27.9/29.4/31.4 ms loss: 0%, British Sky Broadcasting Limited, Sky Broadband, LONDON, UNITED KINGDOM
+     192.168.1.19:3076  -   109.217.59.44:3076  U active  TX: 5407 RX: 2432 PING DST No Reply, Orange S.A., IP2000-ADSL-BAS BSNCY652 Nancy Bloc 1, NANCY, FRANCE
+     192.168.1.19:3076  -  188.104.213.20:3076  U active  TX: 5317 RX: 2560 PING DST min/avg/max: 50.8/52.3/54.8 ms loss: 0%, Vodafone GmbH, ARCOR AG, SULZBACH, GERMANY
+     192.168.1.19:3076  -    42.86.253.76:3076  U active  TX: 882 RX: 0 PING DST No Reply, CHINA169-Backbone CNCGROUP China169 Backbone, UNICOM Liaoning Province Network, SHENYANG, CHINA
+     192.168.1.19:3076  -  10.188.236.191:3076  U active  TX: 900 RX: 0 PING DST No Reply, ?, ?, ?, ?
+     192.168.1.19:3076  -  112.253.207.41:3076  U active  TX: 894 RX: 0 PING DST No Reply, CHINA169-Backbone CNCGROUP China169 Backbone, China Unicom Shandong province network, JINAN, CHINA
+     192.168.1.19:50700 -   23.74.123.156:443   T active  TX: 107716 RX: 1869474 PING DST min/avg/max: 10.4/11.6/12.7 ms loss: 0%, Akamai International B.V., Akamai International, BV, AMSTERDAM, NETHERLANDS
+     192.168.1.19:3076  -   133.5.109.150:3551  U active  TX: 810 RX: 0 PING DST No Reply, Kyushu University, Japan Network Information Center, TOKYO, JAPAN
+     192.168.1.19:3076  -  227.70.120.148:31000 U active  TX: 12 RX: 0 PING DST No Reply, ?, ?, ?, ?
+     192.168.1.19:50729 - 134.170.178.181:443   T active  TX: 3197 RX: 4951 PING DST min/avg/max: 157.8/158.3/158.9 ms loss: 0%, Microsoft Corporation, Microsoft Corp, REDMOND, UNITED STATES
+      62.57.16.40:3076  -    192.168.1.19:3076  U active  TX: 646 RX: 691 PING SRC min/avg/max: 56.7/122.2/377.4 ms loss: 0%, Cableuropa - ONO, ONO, LLEIDA, SPAIN
+     192.168.1.19:50730 - 134.170.178.181:443   T active  TX: 12001 RX: 16117 PING DST min/avg/max: 158.0/159.2/160.0 ms loss: 0%, Microsoft Corporation, Microsoft Corp, REDMOND, UNITED STATES
+     192.168.1.19:50727 -   131.253.28.54:443   T active  TX: 3018 RX: 1258 PING DST min/avg/max: 159.6/160.8/161.8 ms loss: 0%, Microsoft Corporation, Microsoft Corp, REDMOND, UNITED STATES
