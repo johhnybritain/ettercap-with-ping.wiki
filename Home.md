@@ -10,6 +10,10 @@ Added command line options:
 
 -X --interval to specify the ping timeout in microseconds, default is 500000 (0.5 seconds)
 
+-Z --port <port> to specify the port to use for traceroute
+
+-y --traceroute <cmd> to specify the command to execute to run traceroute, using %d in place of port and %s in place of target host
+
 Added text UI commands:
 
 (xX) lists active connections, pings any remote hosts, and finds geolocation info using whois and maxminddb (if maxminddb enabled)
@@ -28,7 +32,7 @@ Example Usage:
 
 Using ettercap ARP poisoning to intercept all xbox live traffic.
 
-ettercap -Tq -f "(ether src 30:59:b7:48:cf:3b) or (ether src e4:f4:c6:8b:5a:9c)" -w ettercap.pcap -i eth0 -M arp:remote /192.168.1.100/ /192.168.1.1/ -P autoadd
+ettercap -Tq -f "(ether src 30:59:b7:48:cf:3b) or (ether src e4:f4:c6:8b:5a:9c)" -w ettercap.pcap -i eth0 -M arp:remote /192.168.1.100/ /192.168.1.1/ -P autoadd -Z 3389 -y 'lft -d %d %s'
 
 XBOX IP: 192.168.1.100 XBOX MAC: 30:59:b7:48:cf:3b Internet Router IP: 192.168.1.1 Internet Router MAC: e4:f4:c6:8b:5a:9c
 
@@ -57,3 +61,23 @@ Active connection list - During Xbox One Call of Duty Advanced Warfare game:
       62.57.16.40:3076  -    192.168.1.19:3076  U active  TX: 646 RX: 691 PING SRC min/avg/max: 56.7/122.2/377.4 ms loss: 0%, Cableuropa - ONO, ONO, LLEIDA, SPAIN
      192.168.1.19:50730 - 134.170.178.181:443   T active  TX: 12001 RX: 16117 PING DST min/avg/max: 158.0/159.2/160.0 ms loss: 0%, Microsoft Corporation, Microsoft Corp, REDMOND, UNITED STATES
      192.168.1.19:50727 -   131.253.28.54:443   T active  TX: 3018 RX: 1258 PING DST min/avg/max: 159.6/160.8/161.8 ms loss: 0%, Microsoft Corporation, Microsoft Corp, REDMOND, UNITED STATES
+ exec: lft -d 3389 137.135.178.35
+ Tracing ....****.*......*****.********.T
+ TTL LFT trace to 137.135.178.35:3389/tcp
+ 1  192.168.1.1 0.9ms
+ 2  10.240.96.1 8.3ms
+ 3  bmly-core-2b-xe-030-0.network.virginmedia.net (213.105.193.113) 10.1ms
+ **  [neglected] no reply packets received from TTLs 4 through 6
+ 7  tcl5-ic-2-ae0-0.network.virginmedia.net (212.250.15.210) 19.8ms
+ 8  m322-mp2.cvx3-a.ltn.dial.ntli.net (213.104.85.66) 19.5ms
+ 9  ae7-0.lon04-96cbe-1b.ntwk.msn.net (191.234.81.158) 22.6ms
+ 10  ae4-0.nyc-96cbe-1a.ntwk.msn.net (204.152.141.191) 88.8ms
+ 11  191.234.84.140 97.8ms
+ 12  191.234.81.224 96.1ms
+ 13  ae14-0.was02-96cbe-1a.ntwk.msn.net (191.234.82.33) 96.5ms
+ **  [neglected] no reply packets received from TTL 14
+ 15  ae31-0.ch1-96c-1b.ntwk.msn.net (191.234.82.115) 125.7ms
+ **  [neglected] no reply packets received from TTLs 16 through 20
+ 21  100.73.132.20 114.1ms
+ **  [neglected] no reply packets received from TTLs 22 through 28
+ 29  [target open] 137.135.178.35:3389 113.3ms
